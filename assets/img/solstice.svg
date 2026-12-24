@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 980" role="img" aria-label="Decorative textile wall hanging">
+<defs>
+ <linearGradient id="wall" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e8dfd0"/><stop offset="1" stop-color="#d8c9b4"/></linearGradient>
+ <linearGradient id="cloth" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e9dfcf"/><stop offset="1" stop-color="#cdbca5"/></linearGradient>
+ <filter id="shadow" x="-30%" y="-20%" width="160%" height="160%"><feGaussianBlur stdDeviation="22"/></filter>
+ <clipPath id="fabric"><path d="M230 178 Q400 186 570 178 L558 830 Q400 842 242 830 Z"/></clipPath>
+ <pattern id="grain" width="14" height="14" patternUnits="userSpaceOnUse"><path d="M1 0V14 M8 0V14" stroke="#fff" stroke-opacity=".12" stroke-width="1"/></pattern>
+</defs>
+<rect width="800" height="980" fill="url(#wall)"/>
+<path d="M0 770 Q220 730 430 760 T800 745V980H0Z" fill="#d4cabb" opacity=".35"/>
+<ellipse cx="410" cy="852" rx="235" ry="46" fill="#3b342d" opacity=".13" filter="url(#shadow)"/>
+<path d="M220 157 Q400 132 580 157" fill="none" stroke="#a77b4e" stroke-width="13" stroke-linecap="round"/>
+<path d="M248 157V178 M552 157V178" stroke="#7a573b" stroke-width="7"/>
+<path d="M230 178 Q400 186 570 178 L558 830 Q400 842 242 830Z" fill="url(#cloth)" stroke="#f5ede0" stroke-width="3"/>
+<g clip-path="url(#fabric)">
+ <circle cx="400" cy="405" r="118" fill="#c46f4d"/>
+ <path d="M400 270V540 M265 405H535 M305 310L495 500 M495 310L305 500" stroke="#f1d9b9" stroke-width="15" stroke-linecap="round"/>
+ <path d="M270 625Q400 530 530 625M270 685Q400 590 530 685" stroke="#6c7967" stroke-width="19" fill="none" stroke-linecap="round"/>
+ <circle cx="400" cy="405" r="42" fill="#e8c18e"/>
+ </g>
+<path d="M230 178 Q400 186 570 178" stroke="#fff" stroke-opacity=".48" stroke-width="4" fill="none"/>
+<path d="M242 830 Q400 842 558 830" stroke="#6a5141" stroke-opacity=".16" stroke-width="7" fill="none"/>
+<path d="M235 190V823 M565 190V823" stroke="#fff" stroke-opacity=".18" stroke-width="3"/>
+<path d="M230 178 Q400 186 570 178 L558 830 Q400 842 242 830Z" fill="url(#grain)" opacity=".55"/>
+<path d="M258 842l-8 28m28-27-6 31m29-29-4 27m33-26-1 27m34-27 1 27m34-26 3 28m34-28 4 27m34-28 6 27m29-28 8 28m23-29 10 27m21-28 11 25" stroke="#8a6d53" stroke-width="3" stroke-linecap="round" opacity=".5"/>
+</svg>
