@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f4ee">
+  <meta name="description" content="Walltale Studio — considered textile wall art for slow, beautiful spaces.">
+  <title>Your account | Walltale Studio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script type="module" src="assets/js/app.js"></script>
+</head>
+<body>
+<div class="announcement"><span>TEXTILE ART FOR THE EVERYDAY SPACE</span><span>COMPLIMENTARY DELIVERY OVER ₺2,500</span></div>
+<header class="site-header">
+  <a class="brand" href="index.html" aria-label="Walltale Studio home"><span class="brand-mark">W</span><span class="brand-name">WALLTALE<small>STUDIO</small></span></a>
+  <button class="menu-toggle" data-menu-toggle aria-label="Toggle navigation">☰</button>
+  <nav class="main-nav" data-nav aria-label="Main navigation">
+    <a href="index.html" data-nav-link="home">Home</a><a href="shop.html" data-nav-link="shop">Shop</a><a href="about.html" data-nav-link="about">Our story</a>
+  </nav>
+  <div class="header-actions">
+    <a class="account-link" href="account.html"><span data-user-label>Account</span></a>
+    <button class="theme-toggle" data-theme-toggle aria-label="Toggle colour theme">◐</button>
+    <a class="cart-link" href="cart.html" aria-label="Shopping bag">Bag <span class="cart-count" data-cart-count>0</span></a>
+  </div>
+</header>
+<main>
+
+<section class="account-page"><div class="account-intro"><span class="eyebrow">THE WALLTALE COMMUNITY</span><h1>Good to have<br><em>you here.</em></h1><p>Sign in to make your space a little more personal. Your wishlist and bag stay in this browser.</p><div class="account-art"><div class="account-art-inner"><span>W</span><small>STUDIO NOTES / 2026</small></div></div></div>
+<div class="account-panel">
+ <div class="signed-in-panel" data-signed-in-only hidden><span class="eyebrow">ACCOUNT OVERVIEW</span><div class="signed-avatar">W</div><h2>Welcome, <span data-account-name>friend</span>.</h2><p data-account-email></p><span class="account-provider" data-account-provider></span><p class="account-success-copy">You are signed in. Your bag and saved pieces are stored in this browser.</p><button class="button button-outline button-full" data-logout>Sign out</button><a class="text-link account-shop-link" href="shop.html">Continue shopping <span>→</span></a></div>
+ <div data-signed-out-only>
+  <div class="auth-tabs"><button class="auth-tab active" data-auth-tab="login">Sign in</button><button class="auth-tab" data-auth-tab="register">Create account</button></div>
+  <div class="auth-message-wrap"><p class="form-message" data-auth-message hidden role="status"></p></div>
+  <div data-auth-panel="login"><h2>Welcome back.</h2><p class="muted-copy">Sign in with your email or Google account.</p>
+   <form class="auth-form" data-login-form><label>Email address<input type="email" name="email" autocomplete="email" required placeholder="you@example.com"></label><label>Password<input type="password" name="password" autocomplete="current-password" required minlength="8" placeholder="At least 8 characters"></label><button class="button button-dark button-full" type="submit">Sign in <span>→</span></button></form>
+  </div>
+  <div data-auth-panel="register" hidden><h2>Make it yours.</h2><p class="muted-copy">Create a local demo account to try the account flow.</p>
+   <form class="auth-form" data-register-form><label>Your name<input name="name" autocomplete="name" required minlength="2" placeholder="Your name"></label><label>Email address<input type="email" name="email" autocomplete="email" required placeholder="you@example.com"></label><label>Password<input type="password" name="password" autocomplete="new-password" required minlength="8" placeholder="At least 8 characters"></label><button class="button button-dark button-full" type="submit">Create account <span>→</span></button></form>
+  </div>
+  <div class="auth-divider"><span>OR CONTINUE WITH</span></div><button class="google-button" type="button" data-google-login><span class="google-g">G</span> Continue with Google</button>
+  <p class="auth-disclaimer">Email accounts are stored locally for this classroom demo. Google sign-in uses Firebase when you add your project configuration. This is not a production authentication system.</p>
+ </div>
+</div></section>
+
+</main>
+<footer class="site-footer">
+ <div class="footer-top"><div><a class="brand footer-brand" href="index.html"><span class="brand-mark">W</span><span class="brand-name">WALLTALE<small>STUDIO</small></span></a><p>Art for walls. Texture for everyday living.</p></div>
+ <div class="footer-links"><div><span class="footer-label">EXPLORE</span><a href="shop.html">Shop all</a><a href="about.html">Our story</a><a href="account.html">Your account</a></div><div><span class="footer-label">NEED HELP?</span><a href="about.html#contact">Contact</a><a href="cart.html">Shopping bag</a><a href="README_TR.md">Project notes</a></div></div></div>
+ <div class="footer-bottom"><span>© 2026 Walltale Studio. Academic demo storefront.</span><span>Made with care in Türkiye · <span data-api-status>Connecting to reference data…</span></span></div>
+</footer>
+</body></html>
